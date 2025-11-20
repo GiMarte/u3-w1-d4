@@ -12,9 +12,7 @@ class SingleBook extends Component {
           height={200}
           width={100}
         />
-        <p>
-          <CommentArea></CommentArea>
-        </p>
+        <CommentArea book={this.props.book.asin}></CommentArea>
       </div>
     );
   }
