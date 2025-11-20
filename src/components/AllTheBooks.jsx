@@ -5,11 +5,11 @@ const AllTheBooks = function ({ books, onSelectBook, searchTerm }) {
     return book.title.toLowerCase().includes(searchTerm.toLowerCase());
   });
   return (
-    <Container>
-      <Row>
+    <Container fluid>
+      <Row className="row row-cols-12 row-cols-md-4">
         {filteredBooks.map((book) => {
           return (
-            <Col key={book.asin} className="w-25 mb-5  col-12">
+            <Col key={book.asin} className="w-25 mb-5">
               <Card className="h-100 border border-dark">
                 <Card.Img src={book.img} className="h-100 w-100" />
                 <Card.Body className="d-flex flex-column">

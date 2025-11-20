@@ -1,4 +1,5 @@
 import { Component } from "react";
+import AddComment from "./AddComment";
 
 class CommentArea extends Component {
   state = {
@@ -44,6 +45,9 @@ class CommentArea extends Component {
             </p>
           );
         })}
+        <AddComment
+          book={this.props.book}
+          onCommentAdded={() => this.getComments()}></AddComment>
       </>
     );
   }
